@@ -12,10 +12,6 @@ Needs JDK 21, Maven and Python (or VS Code Live Server). Run from the project fo
 2. Frontend (second terminal): `python -m http.server 5500 --directory frontend`
 3. Open http://localhost:5500
 
-| Demo login | Password | Role |
-|---|---|---|
-| admin | admin123 | Admin |
-| S101, S102 | pass123 | User |
 
 ## How it works
 | File | Job | Java ideas |
