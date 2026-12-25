@@ -1,0 +1,161 @@
+* {
+    box-sizing: border-box;
+}
+[hidden] {
+    display: none !important;
+}
+body {
+    margin: 0;
+    font:
+        15px/1.5 system-ui,
+        sans-serif;
+    background: #f3f6f4;
+    color: #17241f;
+}
+h1,
+h2 {
+    font-family: Georgia, serif;
+    margin: 0 0 0.5rem;
+}
+input {
+    font: inherit;
+    padding: 0.55rem;
+    border: 1px solid #a9bab2;
+    border-radius: 4px;
+    width: 100%;
+}
+button {
+    font: inherit;
+    cursor: pointer;
+    padding: 0.45rem 0.9rem;
+    border: 0;
+    border-radius: 4px;
+    background: #1f5c48;
+    color: #fff;
+}
+label {
+    display: block;
+    margin-bottom: 0.8rem;
+}
+.card {
+    max-width: 340px;
+    margin: 12vh auto;
+    padding: 2rem;
+    background: #fff;
+    border-top: 8px solid #c8902e;
+}
+#app {
+    display: grid;
+    grid-template-columns: 210px 1fr;
+    min-height: 100vh;
+}
+aside {
+    background: #143a2e;
+    color: #fff;
+    padding: 1.5rem 1rem;
+}
+nav {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+nav button {
+    background: transparent;
+    text-align: left;
+}
+nav button.active,
+nav button:hover {
+    background: #2b6b55;
+}
+main {
+    padding: 1.5rem;
+    min-width: 0;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+#stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    margin: 1rem 0;
+}
+#stats div {
+    background: #fff;
+    padding: 1rem;
+    border-left: 5px solid #c8902e;
+}
+#stats strong {
+    display: block;
+    font:
+        2rem Georgia,
+        serif;
+}
+.tools {
+    display: flex;
+    gap: 0.6rem;
+    margin-bottom: 1rem;
+}
+.tools button {
+    white-space: nowrap;
+}
+.scroll {
+    overflow-x: auto;
+    background: #fff;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+th,
+td {
+    padding: 0.7rem;
+    text-align: left;
+    border-bottom: 1px solid #dde6e1;
+}
+td button {
+    margin: 2px;
+}
+tr.late td {
+    background: #fdecea;
+}
+dialog {
+    border: 0;
+    border-radius: 6px;
+    width: min(360px, 92vw);
+}
+dialog::backdrop {
+    background: #0d261e99;
+}
+#toast {
+    position: fixed;
+    bottom: 1rem;
+    right: 1rem;
+    max-width: 90vw;
+    padding: 0.8rem 1rem;
+    background: #1f5c48;
+    color: #fff;
+    display: none;
+    z-index: 5;
+}
+#toast.show {
+    display: block;
+}
+#toast.error {
+    background: #a32d24;
+}
+@media (max-width: 800px) {
+    #app {
+        grid-template-columns: 1fr;
+        align-content: start;
+    }
+    nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+    #stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
