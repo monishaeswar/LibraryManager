@@ -1,0 +1,6 @@
+id,title,author,category,borrowerId,dueDate
+B001,Effective Java,Joshua Bloch,Programming,,
+B002,Clean Code,Robert C. Martin,Programming,,
+B003,Introduction to Algorithms,Thomas H. Cormen,Computer Science,,
+B004,Wings of Fire,A. P. J. Abdul Kalam,Biography,,
+B005,Operating System Concepts,Abraham Silberschatz,Computer Science,,
